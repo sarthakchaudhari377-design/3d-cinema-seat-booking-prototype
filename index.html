@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D Cinema Seat-Booking Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro"><h2>3D Cinema Seat-Booking Prototype</h2><p style="margin:8px 0 18px">Best with sound on</p><button id="enter">Enter the theatre</button></div>
+<header>
+  <div><b>3D Cinema Seat-Booking Prototype</b><small id="hint">Drag to rotate, pinch or scroll to zoom</small></div>
+  <div id="tools"><button id="play">Pause</button><button id="sound">Sound: off</button><button id="choose">Choose video</button><input id="file" type="file" accept="video/*" hidden><button id="slide">Show slide</button><button id="tour">360° tour</button><button id="lights">Lights: off</button></div>
+</header>
+<div id="panel">
+  <div class="row" id="nav" hidden><button id="prev">‹ Prev</button><button id="pick"></button><button id="next">Next ›</button></div>
+  <div class="row"><span id="picked"></span><span id="total"></span></div>
+  <div class="row main"><button id="preview">Preview from seat</button><button id="book">Book</button></div>
+</div>
+<dialog id="done"><h2>Booking confirmed</h2><p id="summary"></p><form method="dialog"><button>Done</button></form></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+<!-- trailer.js holds the video as text, so it works by double-clicking -->
+<script src="trailer.js"></script>
+</body>
+</html>

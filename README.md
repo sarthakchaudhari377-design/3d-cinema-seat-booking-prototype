@@ -1,2 +1,16 @@
-# 3d-cinema-seat-booking-prototype
-D Cinema Seat-Booking Prototype replaces the flat seat map with an interactive 3D theatre. Users can rotate the hall, select from 186 seats, fly to any seat to see the view of the screen, and confirm a demo booking with a live price total. It is built with HTML, CSS, JavaScript and Three.js
+# 3D Cinema Seat-Booking Prototype
+
+A 3D cinema seat-booking prototype: preview the screen from your seat before you book.
+
+## Features
+- 186 seats in a 3D hall, built with Three.js
+- Tap to select seats, with live total (₹250 per seat)
+- Fly to any seat and look around 360°
+- Booking confirmation (demo only, no payment)
+
+## Run it
+Open `index.html` in a browser (needs internet to load Three.js).
+Tap **Enter the theatre**, then use **Choose video** to play a clip on the screen.
+
+## Built with
+HTML, CSS, JavaScript, Three.js r128
