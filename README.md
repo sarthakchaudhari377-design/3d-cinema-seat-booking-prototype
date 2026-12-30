@@ -15,8 +15,4 @@ Tap **Enter the theatre**, then use **Choose video** to play a clip on the scree
 ## Built with
 HTML, CSS, JavaScript, Three.js r128
 
-## Screenshots
-![Theatre view](screenshots/hall.png)
-![Selected seats](screenshots/selected.png)
-![View from a seat](screenshots/seat-view.png)
-![Booking confirmation](screenshots/booking.png)
+
