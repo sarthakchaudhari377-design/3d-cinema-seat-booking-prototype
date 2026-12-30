@@ -449,7 +449,7 @@ $('enter').onclick = () => {
 };
 $('slide').onclick = showSlide;
 video.onvolumechange = () => $('sound').textContent = 'Sound: ' + (video.muted ? 'off' : 'on');
-video.onplay = () => { clearTimeout(slideTimer); screenMat.map = screenTex; $('play').textContent = 'Pause'; };
+video.onplaying = () => { clearTimeout(slideTimer); screenMat.map = screenTex; $('play').textContent = 'Pause'; };
 video.onpause = () => $('play').textContent = 'Play';
 $('play').onclick = () => video.paused ? startFilm() : video.pause();
 $('sound').onclick = () => video.muted = !video.muted;
