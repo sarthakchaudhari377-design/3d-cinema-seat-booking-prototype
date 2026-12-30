@@ -21,3 +21,7 @@ HTML, CSS, JavaScript, Three.js r128
 ![Selected seats](selected.png)
 ![View from a seat](seat-view.png)
 ![Booking confirmation](booking.png)
+
+## 🎬 Live Demo
+
+[**Try the prototype**](https://sarthakchaudhari377-design.github.io/3d-cinema-seat-booking-prototype/)
